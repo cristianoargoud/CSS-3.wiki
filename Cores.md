@@ -1,0 +1,81 @@
+# Índice
+
+[1. Cores](#documento-html-5-b%C3%A1sico)
+
+[2. Comentários](#coment%C3%A1rios) 
+
+[3. Negrito](#negrito) 
+
+[4. Itálico](#it%C3%A1lico)
+
+[5. Sublinhado](#sublinhado)
+
+[6. Riscado](#riscado)
+
+[7. Pequeno](#pequeno)
+
+[8. Acima](#acima)
+
+[9. Abaixo](#abaixo)
+
+[10. Citação](#cita%C3%A7%C3%A3o)
+
+[11. Parágrafo](#par%C3%A1grafo)
+
+[12. Quebra de Linha](#quebra-de-linha)
+
+[13. Títulos](#t%C3%ADtulos)
+
+[13. Span](#span)
+
+[14. Bdo](#bdo)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
+
+***
+
+## Cores
+* Existem quatro maneiras de se passar cores como valores de propriedades.
+
+### Nomes
+* As cores podem ser passadas por nomes.
+* É possível usar valores como: red, blue, lightgreen, darkorange, chocolate, gold, lavender, coral, etc.
+* Agora o CSS também aceita “transparent” como valor, deixando a propriedade sem nenhuma cor.
+
+_Exemplo:_
+
+```html
+{color: blue;}
+```
+
+### RGB
+* Todas as cores são basicamente criadas a partir de três cores básicas: vermelho, verde e azul. Com isso, temos o padrão RGB (Red, Green, Blue).
+* Para se obter uma cor, passamos a quantidade de vermelho, verde e azul que queremos. O menor valor é 0 e o maior é 255.
+* Também é possível utilizar valores percentuais de 0 até 100%
+
+_Exemplo:_
+
+```html
+// Cor Vermelha
+rgb(255, 0, 0)
+rgb(100%, 0%, 0%)
+```
+
+### RGBA
+
+* Também há o padrão RGBA, onde A (alpha) indica a transparência da cor. O valor máximo é 1 e o menor é 0.
+    * 0 deixará a cor totalmente transparente, e 1 deixará a cor totalmente opaca. Se quisermos uma cor 50% transparente, passaríamos 0.5.
+
+_Exemplo:_
+
+```html
+rgba(255, 153, 49, 0.3)
+```
+
+### HEXADECIMAL
+* Eles seguem a mesma ideia do RGB: passamos os valores de vermelho, verde e azul. A diferença é que as cores em hexadecimal começam com um “#”, e os números de 0 a 255 seguem o formato hexadecimal.
+
+
+
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
