@@ -1,16 +1,16 @@
 # Índice
 
-[1. Cores](#documento-html-5-b%C3%A1sico)
+[1. Cores](#cores)
 
-[2. HSL e HSLA](#coment%C3%A1rios) 
+[2. HSL e HSLA](#hsl-e-hsla) 
 
-[3. Color](#negrito) 
+[3. Color](#color) 
 
-[4. Background](#it%C3%A1lico)
+[4. Background](#background)
 
-[5. Opacity](#sublinhado)
+[5. Opacity](#opacity)
 
-[6. Borders](#riscado)
+[6. Borders](#borders)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#css-3---desenvolvimento-web-b%C3%A1sico)
 
@@ -66,7 +66,8 @@ _Exemplo:_
 ```html
 div2 { background-color: #ABABAB; }
 ```
-[![Escopo](https://raw.githubusercontent.com/cristianoargoud/CSS-3/main/imagens/Topo.png)](#)
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## HSL e HSLA
 * O HSL serve para declarar cores de acordo com três parâmetros:
@@ -85,6 +86,8 @@ div5 { background-color: hsl(120, 100%, 50%); }
 div6 { background-color: hsla(120, 50%, 50%, 0.5);}
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Color
 * A propriedade color serve para alterar a cor da fonte.
 
@@ -93,6 +96,8 @@ _Exemplo:_
 ```html
 div{ color: red; }
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Background
 * A propriedade background muda o fundo dos elementos.
@@ -103,6 +108,8 @@ _Exemplo:_
 div{ background-color: #00FF00; }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Opacity
 * A opacidade não é uma propriedade de cor, mas como influencia na visibilidade do elemento.
 * A opacidade é um número entre 0 e 1, onde 0 é transparente e 1 é opaco.
@@ -112,6 +119,8 @@ _Exemplo:_
 ```html
 div{ opacity: 0.5; }
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Borders
 * Alterando as bordas de um elemento
@@ -127,3 +136,5 @@ div{
 ```
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#css-3---desenvolvimento-web-b%C3%A1sico)
