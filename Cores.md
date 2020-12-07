@@ -46,7 +46,8 @@
 _Exemplo:_
 
 ```html
-{color: blue;}
+div1 { background-color: yellow; }
+div2 {color: blue;}
 ```
 
 ### RGB
@@ -58,8 +59,8 @@ _Exemplo:_
 
 ```html
 // Cor Vermelha
-rgb(255, 0, 0)
-rgb(100%, 0%, 0%)
+div3 { background-color: rgb(125, 89, 65); }
+div4 { background-color: rgb(100%, 0%, 0%); }
 ```
 
 ### RGBA
@@ -70,7 +71,7 @@ rgb(100%, 0%, 0%)
 _Exemplo:_
 
 ```html
-rgba(255, 153, 49, 0.3)
+div4 { background-color: rgba(125, 89, 65, 0.5); }
 ```
 
 ### HEXADECIMAL
@@ -81,8 +82,7 @@ Exemplo: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F, 10, 11,...
 _Exemplo:_
 
 ```html
-//Cor Vermelha
-#ff0000
+div2 { background-color: #ABABAB; }
 ```
 
 ## HSL e HSLA
@@ -98,7 +98,8 @@ _Exemplo:_
 _Exemplo:_
 
 ```html
-hsla(50, 10%, 38%, 0.7)
+div5 { background-color: hsl(120, 100%, 50%); }
+div6 { background-color: hsla(120, 50%, 50%, 0.5);}
 ```
 
 ## Color
@@ -107,9 +108,7 @@ hsla(50, 10%, 38%, 0.7)
 _Exemplo:_
 
 ```html
-div{
-  color: red;
-}
+div{ color: red; }
 ```
 
 ## Background
@@ -118,22 +117,17 @@ div{
 _Exemplo:_
 
 ```html
-div{
-  background-color: #00FF00;
-}
+div{ background-color: #00FF00; }
 ```
 
 ## Opacity
-
 * A opacidade não é uma propriedade de cor, mas como influencia na visibilidade do elemento.
 * A opacidade é um número entre 0 e 1, onde 0 é transparente e 1 é opaco.
 
 _Exemplo:_
 
 ```html
-div{
-  opacity: 0.5;
-}
+div{ opacity: 0.5; }
 ```
 
 ## Borders
@@ -148,7 +142,5 @@ div{
   border-color: #00FF00;
 }
 ```
-
-
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
