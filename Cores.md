@@ -84,6 +84,7 @@ _Exemplo:_
 ```html
 div2 { background-color: #ABABAB; }
 ```
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/CSS-3/main/imagens/Topo.png)](#)
 
 ## HSL e HSLA
 * O HSL serve para declarar cores de acordo com três parâmetros:
