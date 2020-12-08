@@ -1,16 +1,14 @@
 # Índice
 
-[1. Cores](#cores)
+[1. Unidades de Medida](#unidades-de-medida)
 
-[2. HSL e HSLA](#hsl-e-hsla) 
+[2. Medidas Absolutas](#medidas-absolutas) 
 
-[3. Color](#color) 
+[3. Medidas Relativas](#medidas-relativas) 
 
-[4. Background](#background)
+[4. Outras Unidades de Medidas](#outras-unidades-de-medidas)
 
-[5. Opacity](#opacity)
-
-[6. Borders](#borders)
+[5. Função CALC](#fun%C3%A7%C3%A3o-calc)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#css-3---desenvolvimento-web-b%C3%A1sico)
 
