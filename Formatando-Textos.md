@@ -79,3 +79,16 @@ p{
   font-style: italic;
 }
 ```
+
+## font-variant
+* A propriedade font-variant é usada para escolher entre as variantes normal ou small-caps.
+
+_Exemplo:_
+
+```html
+p{
+  font-family: "Times New Roman", Tahoma, arial;
+  font-variant: small-caps;
+}
+```
+
