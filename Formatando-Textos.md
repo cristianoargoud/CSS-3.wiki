@@ -92,3 +92,25 @@ p{
 }
 ```
 
+## font-weight
+* A propriedade font-weight é utilizada para definir o peso da fonte.
+* O peso da fonte é a espessura dos traços que formam o caractere. É normalmente utilizado para definir um maior ou menor grau de destaque para o texto. 
+* Os seguintes valores são aceitos:
+    * Thin
+    * Extra light
+    * Light
+    * Normal
+    * Medium
+    * Semi bold
+    * Bold
+    * Extra bold
+    * Black
+
+_Exemplo:_
+
+```html
+p{
+   font-weight: bold;
+}
+```
+
