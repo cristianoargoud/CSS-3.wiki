@@ -46,6 +46,8 @@ p {
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## API de fontes do Google
 * A API de fontes criado pelo Google tem como objetivo acessar de forma remota fontes hospedadas no servidor do Google criando apenas um link na seção <head> do site. 
 * Com o uso desta API não há a necessidade de baixar e hospedar as fontes. Basta apenas indicar qual fonte deseja utilizar (desde que ela esteja disponível no servidor remoto do Google).
@@ -58,12 +60,13 @@ _Exemplo HTML:_
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200&display=swap" rel="stylesheet">
 </head>
 ```
-
 _Exemplo CSS:_
 
 ```html
 font-family: 'Oswald', sans-serif;
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## font-style
 * A propriedade font-style é utilizada para definir o estilo da fonte, sendo que os valores possíveis são:   
@@ -80,6 +83,8 @@ p{
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## font-variant
 * A propriedade font-variant é usada para escolher entre as variantes normal ou small-caps.
 
@@ -91,6 +96,8 @@ p{
   font-variant: small-caps;
 }
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## font-weight
 * A propriedade font-weight é utilizada para definir o peso da fonte.
@@ -114,6 +121,8 @@ p{
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## font-size
 * Propriedade utilizada para definir o tamanho da fonte em uso.
 * Pode-se definir o tamanho de uma fonte por: valores absolutos, valores relativos ou ainda por um valor de porcentagem.
@@ -134,6 +143,8 @@ p {
   font-size: x-large;
 }
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## font-stretch
 * Propriedade utilizada para indicar o grau de condensação ou expansão dos caracteres de uma fonte.
@@ -157,6 +168,8 @@ p{
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## font-size-adjust
 * A propriedade font-size-adjust especifica que o tamanho da fonte deve ser escolhido baseado na altura das letras minúsculas.
 
@@ -169,6 +182,8 @@ p{
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## color
 * Ajusta a cor da fonte.
 
@@ -180,6 +195,8 @@ p{
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## text-indent
 * A propriedade text-indent permite aplicar espaço à primeira linha de um parágrafo.
 
@@ -190,6 +207,8 @@ p{
   text-indent: 20px;
 }
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## text-align
 * Com a propriedade text-align, os textos podem ser alinhados à esquerda (left), à direita (right) ou centralizados (center). Tem também o valor justify, que justifica o texto.
@@ -210,6 +229,8 @@ h3{
   text-align: center;
 }
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## text-decoration
 * A propriedade text-decoration possibilita aplicar "efeitos" ou "decorações" em textos. 
@@ -234,6 +255,8 @@ h3{
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## text-transform
 * A propriedade text-transform controla o tipo de "caixa" (maiúscula ou minúscula) do texto.
 
@@ -249,6 +272,8 @@ p {
   text-transform: uppercase;
 }
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Text Shadow
 * Essa propriedade adiciona sombras ao texto.
@@ -267,6 +292,8 @@ h1 {
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Letter Spacing
 * A função do letter-spacing é aplicar um espaço entre as letras do texto do elemento.
 
@@ -277,6 +304,8 @@ p{
   letter-spacing: 2px;
 }
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Word Spacing
 * Define um espaçamento entre as palavras do texto.
@@ -289,6 +318,8 @@ p{
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Line Height
 * Aplica a altura da linha em porcentagem.
 
@@ -300,6 +331,8 @@ p{
 }
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## White Space
 * Esta propriedade aceita os seguintes valores:
 
@@ -308,3 +341,7 @@ p{
 * `pre-wrap` - Os espaços (e tabs) em branco são preservados pelo browser e há quebra de linha. Novas linhas são preservadas;
 * `nowrap` - O texto é apresentado em uma única linha na tela. Não há quebra de linha até ser encontrada uma tag <br/>. Novas linhas não são preservadas, não há quebra de linha;
 * `pre-line` – Sequências de quebra de linha são preservadas.
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#css-3---desenvolvimento-web-b%C3%A1sico)
