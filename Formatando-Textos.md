@@ -114,25 +114,197 @@ p{
 }
 ```
 
-## font-weight
-* A propriedade font-weight é utilizada para definir o peso da fonte.
-* O peso da fonte é a espessura dos traços que formam o caractere. É normalmente utilizado para definir um maior ou menor grau de destaque para o texto. 
-* Os seguintes valores são aceitos:
-    * Thin
-    * Extra light
-    * Light
-    * Normal
-    * Medium
-    * Semi bold
-    * Bold
-    * Extra bold
-    * Black
+## font-size
+* Propriedade utilizada para definir o tamanho da fonte em uso.
+* Pode-se definir o tamanho de uma fonte por: valores absolutos, valores relativos ou ainda por um valor de porcentagem.
+
+    * xx-small
+    * x-small
+    * small
+    * medium
+    * large
+    * x-large
+    * xx-large
+
+_Exemplo:_
+
+```html
+p {
+  font-family: "Times New Roman", Tahoma, arial;
+  font-size: x-large;
+}
+```
+
+## font-stretch
+* Propriedade utilizada para indicar o grau de condensação ou expansão dos caracteres de uma fonte.
+* O resultado de font-stretch varia de acordo com a família da fonte que você estiver usando.
+
+    * normal
+    * ultra-condensed
+    * extra-condensed
+    * condensed
+    * semi-condensed
+    * ultra-expanded
+    * extra-expanded
+    * expanded
+    * semi-expanded
 
 _Exemplo:_
 
 ```html
 p{
-   font-weight: bold;
+  font-stretch: condensed;
 }
 ```
 
+## font-size-adjust
+* A propriedade font-size-adjust especifica que o tamanho da fonte deve ser escolhido baseado na altura das letras minúsculas.
+
+_Exemplo:_
+
+```html
+p{
+  font: 12px verdana;
+  font-size-adjust:0.545;
+}
+```
+
+## color
+* Ajusta a cor da fonte.
+
+_Exemplo:_
+
+```html
+p{
+  color: blue;
+}
+```
+
+## text-indent
+* A propriedade text-indent permite aplicar espaço à primeira linha de um parágrafo.
+
+_Exemplo:_
+
+```html
+p{
+  text-indent: 20px;
+}
+```
+
+## text-align
+* Com a propriedade text-align, os textos podem ser alinhados à esquerda (left), à direita (right) ou centralizados (center). Tem também o valor justify, que justifica o texto.
+* E o alinhamento justificado é aquele que o bloco de texto tenha uma forma mais uniforme.
+
+_Exemplo:_
+
+```html
+h1{
+  text-align: left;
+}
+
+h2{
+  text-align: right;
+}
+
+h3{
+  text-align: center;
+}
+```
+
+## text-decoration
+* A propriedade text-decoration possibilita aplicar "efeitos" ou "decorações" em textos. 
+
+    * line-through (Cortado)
+    * overline (Uma linha acima)
+    * underline (Sublinhado)
+
+_Exemplo:_
+
+```html
+h1{
+  text-decoration: line-through;
+}
+
+h2{
+  text-decoration: overline;
+}
+
+h3{
+  text-decoration: underline;
+}
+```
+
+## text-transform
+* A propriedade text-transform controla o tipo de "caixa" (maiúscula ou minúscula) do texto.
+
+    * `capitalize` - Capitaliza a primeira letra de cada palavra.
+    * `uppercase` - Converte todas as letras para maiúscula.
+    * `lowercase` - Converte todas as letras para minúscula.
+    * `none`- Sem transformações.
+
+_Exemplo:_
+
+```html
+p {
+  text-transform: uppercase;
+}
+```
+
+## Text Shadow
+* Essa propriedade adiciona sombras ao texto.
+* Os seguintes parâmetros são passados:
+
+* Posição horizontal
+* Posição vertical
+* Nível de ofuscação
+* Cor da sombra.
+
+_Exemplo:_
+
+```html
+h1 {
+    text-shadow: 2px 2px 5px #FF0000;
+}
+```
+
+## Letter Spacing
+* A função do letter-spacing é aplicar um espaço entre as letras do texto do elemento.
+
+_Exemplo:_
+
+```html
+p{
+  letter-spacing: 2px;
+}
+```
+
+## Word Spacing
+* Define um espaçamento entre as palavras do texto.
+
+_Exemplo:_
+
+```html
+p{
+  word-spacing: 10px;
+}
+```
+
+## Line Height
+* Aplica a altura da linha em porcentagem.
+
+_Exemplo:_
+
+```html
+p{
+    line-height: 200%;
+}
+```
+
+## White Space
+* Esta propriedade aceita os seguintes valores:
+
+* `normal` - Os espaços (e tabs) em branco são ignorados pelo browser;
+* `pre` - Os espaços (e tabs) em branco são preservados pelo browser e não há quebra de linha. Novas linhas são preservadas;
+* `pre-wrap` - Os espaços (e tabs) em branco são preservados pelo browser e há quebra de linha. Novas linhas são preservadas;
+* `nowrap` - O texto é apresentado em uma única linha na tela. Não há quebra de linha até ser encontrada uma tag <br/>. Novas linhas não são preservadas, não há quebra de linha;
+* `pre-line` – Sequências de quebra de linha são preservadas.
