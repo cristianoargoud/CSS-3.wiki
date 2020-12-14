@@ -1,14 +1,40 @@
 # Índice
 
-[1. Unidades de Medida](#unidades-de-medida)
+[1. Font-family](#font-family)
 
-[2. Medidas Absolutas](#medidas-absolutas) 
+[2. API de fontes do Google](#api-de-fontes-do-google) 
 
-[3. Medidas Relativas](#medidas-relativas) 
+[3. font-style](#font-style) 
 
-[4. Outras Unidades de Medidas](#outras-unidades-de-medidas)
+[4. font-variant](#font-variant)
 
-[5. Função CALC](#fun%C3%A7%C3%A3o-calc)
+[5. font-weight](#font-weight)
+
+[6. font-size](#font-size)
+
+[7. font-stretch](#font-stretch)
+
+[8. font-size-adjust](#font-size-adjust)
+
+[9. color](#color)
+
+[10. text-indent](#text-indent)
+
+[11. text-align](#text-align)
+
+[12. text-decoration](#text-decoration)
+
+[13. text-transform](#text-transform)
+
+[14. Text Shadow](#text-shadow)
+
+[15. Letter Spacing](#letter-spacing)
+
+[16. Word Spacing](#word-spacing)
+
+[17. Line Height](#line-height)
+
+[18. White Space](#white-space)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#css-3---desenvolvimento-web-b%C3%A1sico)
 
