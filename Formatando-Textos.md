@@ -26,15 +26,15 @@
 
 [13. text-transform](#text-transform)
 
-[14. Text Shadow](#text-shadow)
+[14. text-shadow](#text-shadow)
 
-[15. Letter Spacing](#letter-spacing)
+[15. letter-spacing](#letter-spacing)
 
-[16. Word Spacing](#word-spacing)
+[16. word-spacing](#word-spacing)
 
-[17. Line Height](#line-height)
+[17. line-height](#line-height)
 
-[18. White Space](#white-space)
+[18. white-space](#white-space)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#css-3---desenvolvimento-web-b%C3%A1sico)
 
@@ -301,7 +301,7 @@ p {
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-## Text Shadow
+## text-shadow
 * Essa propriedade adiciona sombras ao texto.
 * Os seguintes parâmetros são passados:
 
@@ -320,7 +320,7 @@ h1 {
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-## Letter Spacing
+## letter-spacing
 * A função do letter-spacing é aplicar um espaço entre as letras do texto do elemento.
 
 _Exemplo:_
@@ -333,7 +333,7 @@ p{
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-## Word Spacing
+## word-spacing
 * Define um espaçamento entre as palavras do texto.
 
 _Exemplo:_
@@ -346,7 +346,7 @@ p{
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-## Line Height
+## line-height
 * Aplica a altura da linha em porcentagem.
 
 _Exemplo:_
@@ -367,6 +367,12 @@ p{
 * `pre-wrap` - Os espaços (e tabs) em branco são preservados pelo browser e há quebra de linha. Novas linhas são preservadas;
 * `nowrap` - O texto é apresentado em uma única linha na tela. Não há quebra de linha até ser encontrada uma tag <br/>. Novas linhas não são preservadas, não há quebra de linha;
 * `pre-line` – Sequências de quebra de linha são preservadas.
+
+_Exemplo:_
+
+```html
+write-space: nowrap
+```
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
