@@ -1,28 +1,18 @@
 # Índice
 
-[1. Font-family](#font-family)
+[1. Box Model](#box-model)
 
-[2. API de fontes do Google](#api-de-fontes-do-google) 
+[2. border-radius](#border-radius) 
 
-[3. font-style](#font-style) 
+[3. Max e Min](#max-e-min) 
 
-[4. font-variant](#font-variant)
+[4. box-sizing](#box-sizing)
 
-[5. font-weight](#font-weight)
+[5. box-shadow](#box-shadow)
 
-[6. font-size](#font-size)
+[6. outline](#outline)
 
-[7. font-stretch](#font-stretch)
-
-[8. font-size-adjust](#font-size-adjust)
-
-[9. color](#color)
-
-[10. text-indent](#text-indent)
-
-[11. text-align](#text-align)
-
-[12. text-decoration](#text-decoration)
+[7. overflow](#overflow)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#css-3---desenvolvimento-web-b%C3%A1sico)
 
