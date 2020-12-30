@@ -62,10 +62,10 @@ h1{
 }
 ```
 
-    * `width` - Define a largura do elemento. Definimos uma largura de 400px;
-    * `margin` - Define a margem externa do elemento. Definimos para 10px;
-    * `padding` - Define a margem interna do elemento. Definimos para 15px;
-    * `border` - Define uma borda para o elemento. Neste exemplo colocamos uma espessura igual a 5px, estilo de borda sólida (linha contínua) e de cor cinza.
+* `width` - Define a largura do elemento. Definimos uma largura de 400px;
+* `margin` - Define a margem externa do elemento. Definimos para 10px;
+* `padding` - Define a margem interna do elemento. Definimos para 15px;
+* `border` - Define uma borda para o elemento. Neste exemplo colocamos uma espessura igual a 5px, estilo de borda sólida (linha contínua) e de cor cinza.
 
 
 _Exemplo:_
