@@ -1,18 +1,18 @@
 # Índice
 
-[1. Box Model](#box-model)
+[1. Posicionamento Relativo](#posicionamento-relativo)
 
-[2. border-radius](#border-radius) 
+[2. Posicionamento Absoluto](#posicionamento-absoluto) 
 
-[3. Max e Min](#max-e-min) 
+[3. Posicionamento Estático](#posicionamento-est%C3%A1tico) 
 
-[4. box-sizing](#box-sizing)
+[4. Posicionamento Fixo](#posicionamento-fixo)
 
-[5. box-shadow](#box-shadow)
+[5. Z-Index](#z-index)
 
-[6. outline](#outline)
+[6. Float](#float)
 
-[7. overflow](#overflow)
+[7. Clear](#clear)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#css-3---desenvolvimento-web-b%C3%A1sico)
 
@@ -35,6 +35,8 @@ div#dois {
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/relativo.png)
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Posicionamento Absoluto
 * Para declararmos um bloco com posicionamento absoluto usamos a propriedade `position:absolute`. Um bloco com posicionamento absoluto retira o elemento da posição original, fazendo com que o lugar deixado seja ocupado pelo elemento que se segue.
 
@@ -53,14 +55,18 @@ Div#dois {
 
 * Veja que a DIV 3 ocupou o espaço deixado pela DIV 2.
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Posicionamento Estático
 * O valor `static` usado em `position` é o valor padrão de posicionamento. Os blocos ficam onde estão. O uso dessa declaração é para sobrescrever um posicionamento declarando anteriormente.
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Posicionamento Fixo
 * Quando definimos a propriedade `position` como `fixed`, o elemento será posicionado em relação à tela.
 * Não importa se houver conteúdo o suficiente para dar scroll, o elemento sempre estará fixo na tela na mesma posição.
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Z Index
 * Quando posicionamos elementos, eles basicamente se movem no eixo X e Y (horizontal e vertical). Não temos algo que indique profundidade para definir que um elemento esteja mais perto ou mais longe da tela.
@@ -80,6 +86,7 @@ div{
 
 * É importante lembrar que a propriedade z-index só funciona em elementos que tenha a propriedade `position` declaradas como `fixed`, `relative` ou `absolute`.
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Float
 * A propriedade float define quando um elemento deve flutuar. Isso significa que os textos e elementos ao seu lado o contornem ao invés de levar a sua caixa em consideração.
@@ -107,6 +114,8 @@ figure {
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/float.png)
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Clear
 * Para parar com o comportamento do float, utilizamos a propriedade clear.
 * Ela tem a função de controlar o comportamento de elementos que apareçam no fluxo do documento após determinado elemento que possui a propriedade `float`. Em outras palavras, ela especifica se um elemento deve ser posicionado ao lado de elementos com float ou se devem ser colocados abaixo deles. A propriedade aceita 4 valores:
@@ -130,8 +139,8 @@ h3 { clear: both; }
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/clear.png)
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-
-
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#css-3---desenvolvimento-web-b%C3%A1sico)
 
 
